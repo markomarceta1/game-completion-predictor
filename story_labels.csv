@@ -1,12 +1,12 @@
 app_id,game,story_end_achievement,notes
-1174180,Red Dead Redemption 2,Achievement8,Redemption - main story ending
+1174180,Red Dead Redemption 2,Achievement10,Endless Summer - end of Epilogue Part 2 (credits); exact
 377160,Fallout 4,NEW_ACHIEVEMENT_50_0,Prepared for the Future - multiple faction endings
 292030,The Witcher 3,PASSED_THE_TRIAL,Passed the Trial - finish the game (not hidden)
 489830,Skyrim Special Edition,NEW_ACHIEVEMENT_8_0,Dragonslayer - main quest ending
-1091500,Cyberpunk 2077,TheWorld,The World - complete main storyline (covers all endings)
-1245620,Elden Ring,ACH02,Age of the Stars - multiple endings; used most-earned ending as lower bound
-1086940,Baldur's Gate 3,BG3_Quest06,Hero of the Forgotten Realms - finish the game (hidden)
-1593500,God of War,ACHIEVEMENT_13,Death Happened Here - finish main story (hidden)
+1091500,Cyberpunk 2077,TheWorld,The World - complete main storyline (covers all endings); lower bound (misses suicide ending and Phantom Liberty-only Tower ending)
+1245620,Elden Ring,ACH11,Hoarah Loux Warrior - mandatory final shared boss before Radagon/Elden Beast for all endings; slight overcount
+1086940,Baldur's Gate 3,BG3_Quest04,All's Well That Ends Well - finish the game (covers all endings); exact
+1593500,God of War,ACHIEVEMENT_11,Last Wish - scatter the ashes (final main quest Mother's Ashes); exact
 1716740,Starfield,10,One Giant Leap - final main quest
 990080,Hogwarts Legacy,PFA_13,The Hero of Hogwarts - defeat Ranrok (main story end; House Cup true ending is PFA_14 at 14.5%)
 1817070,Marvel's Spider-Man Remastered,endgame,End Game - complete Act 3 (main story ending; hidden)
