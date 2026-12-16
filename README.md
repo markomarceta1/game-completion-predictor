@@ -31,6 +31,18 @@ It produced a mean absolute error of 8.39 percentage points, compared with 10.67
 
 ![Predicted vs actual story completion](images/predicted_vs_actual.png)
 
+## Where players quit
+
+Lining up each game's story achievements in order shows where players drop off, not just how many finish.
+
+![Story drop-off curves](images/dropoff_curves.png)
+
+- **Most quitting happens early.** God of War drops from 100% to about 63% in the first quarter of the story, then loses only about 16 more points over the rest of the game.
+- **About 24% of Resident Evil 4 owners never beat the first boss.**
+- **Miles Morales holds players best:** about 60% reach the ending.
+
+*Caveat: the x-axis is checkpoint order, not hours played, so progress % is approximate.*
+
 ## How I used AI
 
 - I used GitHub Copilot to write the data-pulling and modeling code.
@@ -46,6 +58,8 @@ It produced a mean absolute error of 8.39 percentage points, compared with 10.67
 - `00_summary.ipynb`: completion table and chart
 - `01_features.ipynb`: feature building and correlations
 - `02_model.ipynb`: linear regression with leave-one-out evaluation
+- `03_dropoff.ipynb`: story drop-off curves for three games
+- `story_chapters.csv`: ordered story-achievement checkpoints for drop-off analysis
 - `games/`: per-game notebooks
 
 ## Limitations
@@ -57,5 +71,6 @@ It produced a mean absolute error of 8.39 percentage points, compared with 10.67
 
 ## Next steps
 
+- Expand drop-off curves to more games.
 - Expand to 100+ games
 - Add a co-op feature (It Takes Two was a big miss)
