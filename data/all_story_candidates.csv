@@ -1,0 +1,529 @@
+app_id,game,achievement_id,display_name,description,unlock_pct
+1888930,The Last of Us™ Part I,71d5d57326f5b8f1,Fallen Firefly,Find a Firefly pendant,74.7
+1888930,The Last of Us™ Part I,2143304396bed9b2,Self-Help,Find one training manual,67.9
+1888930,The Last of Us™ Part I,d6637d641c0a684f,Savage Starlight Fan,Find a comic,61.7
+1888930,The Last of Us™ Part I,284b17b75ee9e837,No Matter What,Complete Part 1,51.0
+1888930,The Last of Us™ Part I,f6bbd883545b7634,Who's A Good Boy?,Pet Buckley the dog,49.8
+1888930,The Last of Us™ Part I,5d6eea83aff89166,Geared Up,Craft every item,48.9
+1888930,The Last of Us™ Part I,33d7ce435071bec5,Sharpest Tool in the Shed,Find all workbench tools,42.4
+1888930,The Last of Us™ Part I,2c22acdebba9a201,Combat Ready,Fully upgrade a weapon,28.4
+1888930,The Last of Us™ Part I,c87c609f99e09e9e,Lights Out,"While in stealth, turn off the spotlight generator in Pittsburgh",27.4
+1888930,The Last of Us™ Part I,2a0b62cab5f059d9,Brick Master,Win the brick throwing contest,27.3
+1888930,The Last of Us™ Part I,d8be398c779c55da,Don't Go,Complete Left Behind,25.6
+1888930,The Last of Us™ Part I,af668020bf9cc65b,Live Bait,Use bricks or bottles to lure an infected into attacking a human,23.3
+1888930,The Last of Us™ Part I,80b0d9d2f5a006fa,Skillz,Win the water gun fight,23.1
+1888930,The Last of Us™ Part I,60dbb44ccacb0121,Sticky Fingers,Open all safes,21.3
+1888930,The Last of Us™ Part I,5843b084be7082dc,Prepared For the Worst,Find all workbenches,20.8
+1888930,The Last of Us™ Part I,44d4de56b74c610b,In Memoriam,Pick up Frank's note after it's discarded,15.8
+1888930,The Last of Us™ Part I,628588a6ffd82ada,Left Hanging,Leave Ellie hanging after a job well done,13.0
+1888930,The Last of Us™ Part I,981b469d0676aa7b,"Build Em Up, Break Em Down",Upgrade and then break one of every melee weapon,12.8
+1888930,The Last of Us™ Part I,fb3aefb32ef01d3f,Waterlogged,Ride the sewer contraption with Henry and Sam,8.4
+1888930,The Last of Us™ Part I,b1c7582cb4bdbe80,Nobody's Perfect,Play the Jak X game in Left Behind,8.1
+1888930,The Last of Us™ Part I,0461a39547e3a2a3,Angel Knives,Defeat Black Fang without getting hit,6.6
+1888930,The Last of Us™ Part I,50acf882e84c2895,Master of Unlocking,Break into every locked door using shivs,5.7
+1888930,The Last of Us™ Part I,429d91ec6e991fa7,Something to Fight For,Find all training manuals,5.5
+1888930,The Last of Us™ Part I,0cb661f85a2415f9,Endure and Survive,Collect all comics,5.1
+1888930,The Last of Us™ Part I,09a57ae84324b621,Look for the Light,Find all Firefly pendants,4.5
+1888930,The Last of Us™ Part I,48d13f3e8665916e,That's All I Got,Survive all of Ellie's jokes,4.3
+1888930,The Last of Us™ Part I,8b77f28f25db173c,Chronicles,Find all notes and artifacts,4.3
+1888930,The Last of Us™ Part I,8e2d13fc783f696f,Getting to Know You,Engage in all optional conversations,4.2
+1888930,The Last of Us™ Part I,0cc86a431a4a8154,It Can't Be For Nothing,Collect all the achievements,4.0
+1817070,Marvel’s Spider-Man Remastered,knockingdownkingpin,Knocking Down Kingpin,,90.2
+1817070,Marvel’s Spider-Man Remastered,spidersensible,Spider-Sensible,Perfect Dodge 10 attacks,75.1
+1817070,Marvel’s Spider-Man Remastered,lostandfound,Lost and Found,Collect 5 Backpacks,75.0
+1817070,Marvel’s Spider-Man Remastered,wingit,Wing It,,74.2
+1817070,Marvel’s Spider-Man Remastered,kingofswing,King of Swing,Complete a level 1 Traversal Benchmark,73.9
+1817070,Marvel’s Spider-Man Remastered,shockandawe,Shock and Awe,,71.3
+1817070,Marvel’s Spider-Man Remastered,andstaydown!,And Stay Down!,Complete a level 1 Combat Benchmark,69.6
+1817070,Marvel’s Spider-Man Remastered,cat_soutofthebag,Cat's Out of the Bag,Collect a Black Cat collectible,68.1
+1817070,Marvel’s Spider-Man Remastered,thescientificmethod,The Scientific Method,Craft your first Upgrade,67.0
+1817070,Marvel’s Spider-Man Remastered,demonsemerge,Demons Emerge,,65.8
+1817070,Marvel’s Spider-Man Remastered,snappydresser,Snappy Dresser,,62.3
+1817070,Marvel’s Spider-Man Remastered,arachnophobia,Arachnophobia,Perform 75 Stealth Takedowns,61.2
+1817070,Marvel’s Spider-Man Remastered,acethebase,Ace the Base,Complete all objectives in a base,59.3
+1817070,Marvel’s Spider-Man Remastered,amazingcoverage,Amazing Coverage,All Surveillance Towers activated,55.5
+1817070,Marvel’s Spider-Man Remastered,thesixassemble,The Six Assemble,,54.5
+1817070,Marvel’s Spider-Man Remastered,grounded,Grounded,,52.1
+1817070,Marvel’s Spider-Man Remastered,grindingalltheway,Grinding All the Way,Max out one Benchmark type,51.4
+1817070,Marvel’s Spider-Man Remastered,stingandsmash,Sting and Smash,,50.3
+1817070,Marvel’s Spider-Man Remastered,shortfuse,Short Fuse,,49.1
+1817070,Marvel’s Spider-Man Remastered,stayingpositive,Staying Positive,,49.1
+1817070,Marvel’s Spider-Man Remastered,endgame,End Game,,48.3
+1817070,Marvel’s Spider-Man Remastered,borntoride,Born to Ride,Ride the Subway 5 times,43.3
+1817070,Marvel’s Spider-Man Remastered,spyhunter,Spy Hunter,,43.3
+1817070,Marvel’s Spider-Man Remastered,overdrive,Overdrive,Complete 10 Vehicle Takedowns,42.7
+1817070,Marvel’s Spider-Man Remastered,catprints,Cat Prints,Track down Black Cat,42.2
+1817070,Marvel’s Spider-Man Remastered,fistsoffury,Fists of Fury,,42.1
+1817070,Marvel’s Spider-Man Remastered,scienceftw!,Science FTW!,Craft 15 Upgrades,41.8
+1817070,Marvel’s Spider-Man Remastered,spidermanabouttown,Spider-Man About Town,Greet 10 citizens,41.0
+1817070,Marvel’s Spider-Man Remastered,backpacker,Backpacker,Collect all Backpacks,40.7
+1817070,Marvel’s Spider-Man Remastered,master_seducation,Master's Education,Achieve Ultimate on a Taskmaster Challenge,39.1
+1817070,Marvel’s Spider-Man Remastered,stickyandtricky,Sticky and Tricky,Chain 4 unique tricks before landing,38.4
+1817070,Marvel’s Spider-Man Remastered,heroforhigher,Hero for Higher,Perch atop Avengers Tower,37.4
+1817070,Marvel’s Spider-Man Remastered,superiorspiderman,Superior Spider-Man,Unlock all Skills,37.1
+1817070,Marvel’s Spider-Man Remastered,somanyhits,So Many Hits...,Achieve a combo of 100,36.1
+1817070,Marvel’s Spider-Man Remastered,alltheking_smen,All the King's Men,,35.8
+1817070,Marvel’s Spider-Man Remastered,sightseeing,Sightseeing,Photograph all Landmarks on the Map,35.1
+1817070,Marvel’s Spider-Man Remastered,ninja,Ninja,,35.0
+1817070,Marvel’s Spider-Man Remastered,tombstonetakedown,Tombstone Takedown,,34.0
+1817070,Marvel’s Spider-Man Remastered,pigeonhunter,Pigeon Hunter,,33.5
+1817070,Marvel’s Spider-Man Remastered,thecatcameback,The Cat Came Back,,31.8
+1817070,Marvel’s Spider-Man Remastered,innersanctuary,Inner Sanctuary,,31.6
+1817070,Marvel’s Spider-Man Remastered,neighbourhoodwatch,Neighbourhood Watch,Complete all Faction Crimes in a district,30.0
+1817070,Marvel’s Spider-Man Remastered,herekittykitty,Here Kitty-Kitty,,28.3
+1817070,Marvel’s Spider-Man Remastered,hugitout,Hug It Out,,27.8
+1817070,Marvel’s Spider-Man Remastered,schooled,Schooled,,27.8
+1817070,Marvel’s Spider-Man Remastered,byefelicia,Bye Felicia,,27.0
+1817070,Marvel’s Spider-Man Remastered,friendlyneighbourhoodspiderman,Friendly Neighbourhood Spider-Man,Complete all Side Missions,26.8
+1817070,Marvel’s Spider-Man Remastered,backintheslammer,Back in the Slammer,,26.0
+1817070,Marvel’s Spider-Man Remastered,r&d,R&D,Complete all Research Stations,25.7
+1817070,Marvel’s Spider-Man Remastered,mercenarytactics,Mercenary Tactics,,25.6
+1817070,Marvel’s Spider-Man Remastered,pullingthetrigger,Pulling the Trigger,,25.6
+1817070,Marvel’s Spider-Man Remastered,challengefinder,Challenge Finder,,25.0
+1817070,Marvel’s Spider-Man Remastered,fullarsenal,Full Arsenal,Max out all Gadgets,23.3
+1817070,Marvel’s Spider-Man Remastered,crossingthethinblueline,Crossing the Thin Blue Line,,23.0
+1817070,Marvel’s Spider-Man Remastered,masterofmasters,Master of Masters,,22.9
+1817070,Marvel’s Spider-Man Remastered,"steelskull,glassjaw","Steel Skull, Glass Jaw",,22.1
+1817070,Marvel’s Spider-Man Remastered,frenemies,Frenemies,,21.6
+1817070,Marvel’s Spider-Man Remastered,thelongcon,The Long Con,,20.6
+1817070,Marvel’s Spider-Man Remastered,disorganisedcrime,Disorganised Crime,Complete all Crimes in a district,20.1
+1817070,Marvel’s Spider-Man Remastered,terminated,Terminated,,19.6
+1817070,Marvel’s Spider-Man Remastered,abitofafixerupper,A Bit of a Fixer-Upper,,18.6
+1817070,Marvel’s Spider-Man Remastered,asuitforallseasons,A Suit For All Seasons,Purchase all Suits,17.8
+1817070,Marvel’s Spider-Man Remastered,theuntouchablespiderman,The Untouchable Spider-Man,Complete any Enemy Base without taking damage,16.9
+1817070,Marvel’s Spider-Man Remastered,iheartmanhattan,I Heart Manhattan,100% complete all districts,16.9
+1817070,Marvel’s Spider-Man Remastered,seducedbythecity,Seduced by the City,100% Complete CTNS: The Heist,16.8
+1817070,Marvel’s Spider-Man Remastered,prohibition,Prohibition,,15.1
+1817070,Marvel’s Spider-Man Remastered,thegangwar,The Gang War,Complete all Crimes in a district,14.9
+1817070,Marvel’s Spider-Man Remastered,unacceptable,Unacceptable,"Complete the ""Scales of Justice"" mission",14.7
+1817070,Marvel’s Spider-Man Remastered,thecityismyfamily,The City is My Family,100% complete CTNS: Turf Wars,13.5
+1817070,Marvel’s Spider-Man Remastered,unplugged,Unplugged,,13.1
+1817070,Marvel’s Spider-Man Remastered,thewagesofwar,The Wages of War,,13.1
+1817070,Marvel’s Spider-Man Remastered,thecitysleeps,The City Sleeps,100% Complete CTNS: Silver Lining,12.6
+1817070,Marvel’s Spider-Man Remastered,screwy,Screwy,Get Spectacular or better in all Screwball Challenges,11.7
+1817070,Marvel’s Spider-Man Remastered,withgreatpower,With Great Power...,,11.7
+1817070,Marvel’s Spider-Man Remastered,turningthescrew,Turning the Screw,Get Spectacular or better in all Screwball Challenges,10.0
+1817070,Marvel’s Spider-Man Remastered,screwballed,Screwballed,Get Spectacular or better in all Screwball Challenges,9.4
+1817070,Marvel’s Spider-Man Remastered,onemoretime,One More Time,Complete a New Game+ playthrough,6.5
+1817070,Marvel’s Spider-Man Remastered,powerandresponsibility,Power and Responsibility,Complete a playthrough on Ultimate difficulty,5.9
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_7,The Mantis,,81.9
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_8,A Long Time Ago,,71.0
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_35,Sabersmith,Fully customize your lightsaber,62.1
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_9,The Obstacle is the Way,,55.6
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_18,Back At You,Defeat 50 enemies with reflected blaster bolts,51.4
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_12,Happy Go Wookiee,,48.2
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_10,Everything is Connected,,42.1
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_13,Her Name Was Masana Tide,,39.1
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_19,Perfect Timing,Parry 100 enemies,38.5
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_28,Bank Shot,Defeat an enemy by colliding them with another enemy,37.7
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_15,Gorgara Falls,,37.0
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_36,The Full Glow-Up,"Customize the look of Cal, BD-1, and the Mantis",36.3
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_16,For A More Civilized Age,,36.2
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_17,I Knew He Was No Good,,35.4
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_11,The Holocron Awaits,,35.0
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_6,Trust Only In The Force,,34.1
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_38,Scum and Villainy,,31.1
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_26,Look Out Below,Send 25 enemies over the edge,30.2
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_24,Don't Mess with BD-1,Defeat an enemy with a hacked droid,29.2
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_29,Blade Master,,27.9
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_33,Full House,Recruit all possible crew members for the Mantis,26.8
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_3,Legendary Beasts,Defeat four mysterious creatures,16.5
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_39,Echo Location,Discover 75 Force Echoes,16.0
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_14,Visiting Alderaan Places,,13.1
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_30,Cal Got Your Tongue?,Slice an oggdo's tongue,10.5
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_21,Triple Take,Defeat 3 enemies using a single lightsaber throw,10.2
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_23,Big Bang,Defeat 20 enemies with explosives,8.7
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_4,Feel the Force,Unlock all Jedi skills,7.8
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_31,Medical Droid,Find all of BD-1's stim canisters,7.1
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_25,Can't Touch This,Precision Evade 100 attacks,7.0
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_37,Data Collector,Scan all enemy types,6.8
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_34,Data Disk,Find all of BD-1's encrypted logs,5.7
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_2,Collector,Collect all chests and secrets,5.5
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_20,Kickoff,Defeat an enemy using only kicks,4.8
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_32,Green Thumb,Have a fully grown terrarium,4.6
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_1,Kicking Back,Kick a phillak that has kicked you,4.5
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_5,"A Galaxy Far, Far Away",Complete all of BD-1's holomaps,4.4
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_22,What Goes Around...,Defeat an enemy with their own Slowed blaster bolt,4.1
+1172380,STAR WARS Jedi: Fallen Order™,Achievement_GOSCC_27,Not So Fast,Defeat 25 enemies while they are under the effect of Empowered Slow,3.1
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a1,Rooftop Duel,,82.4
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a2,For Saw Gerrera,,81.2
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a3,Grab Some Seat,,73.1
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a36,Can You Pet the Bogling?,,69.5
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a4,The Past Made Present,,66.3
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a5,"Survivors, We Adapt",,63.0
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a18,They Never Saw It Coming,Kill an unaware enemy 20 times,62.0
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a6,Among the Masters,,62.0
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a38,Who Gives a Puck,,59.1
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a7,For the Path,,54.6
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a23,Mirror Match,A Confused enemy defeats an enemy of the same type,54.1
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a33,Skywalker,Keep your feet off the ground and walls for 60 seconds,52.5
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a8,Out of Bedlam,,51.9
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a30,"Now, This Isn't Podracing",Travel 500m of distance while riding creatures,51.5
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a9,Tanalorr Bound,,47.1
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a31,Cleaning Up,,46.2
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a10,Tragedy,,45.5
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a11,At the Precipice,,44.4
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a12,Into the Abyss,,43.2
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a45,Kitted Out,"Customize BD-1, the blaster, and Cal's lightsaber with new parts",42.2
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a13,A Place You Could Call Home,,41.9
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a43,"Hey, Luke At Us",Equip a new cosmetic in every Cal slot,41.4
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a40,Greezy Money,Trade 25 collected items,40.1
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a26,Riposte,Parry a Force Pull resisting enemy,37.6
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a17,Catch!,Hit 3 enemies with a single roller mine,35.6
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a32,They're Probably Fine,,33.5
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a29,There Is No Try,Help lift a ship out of the tar pits,32.7
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a14,Han Slowlo,Defeat 50 enemies under the effect of Slow,32.1
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a52,The Jedi Path,Fully upgrade 3 skill trees,30.3
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a19,This Is Canon,Push an enemy into the Shattered Moon mining cannon,25.9
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a34,It's a Trap,,24.9
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a16,You've Got A Friend,Direct your companions to assist in combat 10 times each,19.9
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a28,King of the World,Reach the highest point of Harvest Ridge,17.9
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a35,Max Capacity,,16.2
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a50,Reconnaissance,Use BD-1 to investigate a target in the distance,15.2
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a25,Slam Dunk,Slam 5 enemies with a single use of Slam,13.9
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a42,A Presence I've Not Felt Since...,,13.8
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a27,Star Tours,Discover and complete all Jedi Chambers,12.8
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a48,Gambler,Win all holotactics matches,12.5
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a47,Growth Spurt,Find space for a full garden,11.2
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a37,Caij Match,,10.1
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a39,Perk of the Job,Equip Perks in all slots,8.9
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a46,Skoova Diving,,8.8
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a20,I'm a Living Legend,Defeat all legendary adversaries,8.5
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a44,Road House,Dropkick an enemy while wearing a mullet,8.2
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a21,Get Down From There,Attack 20 Lifted enemies,7.1
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a49,Intergalactic Geographic,Scan every type of enemy to fill out the Tactical Guide,6.9
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a41,Cobra Cal,Train with your weapons while wearing a headband,6.1
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a15,So Uncivilized,Defeat 10 enemies with shots using the Point Blank skill,6.0
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a53,"Blood, Sweat, and Tears",Complete all Force Tears,5.8
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a51,Splurgle,,5.2
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a22,One With the Force,Avoid 50 attacks using Focus Sight,5.1
+1774580,STAR WARS Jedi: Survivor™,Achievement_GOSCC_a24,Pinpoint,Execute 10 perfectly timed Precision Releases,5.0
+870780,CONTROL Ultimate Edition,HILT_OF_CALIBURN_ACHIEVEMENT,Choose to be Chosen,Obtain the Service Weapon,89.6
+870780,CONTROL Ultimate Edition,ITS_A_SHIFTING_PLACE_ACHIEVEMENT,Welcome to the Oldest House,,79.4
+870780,CONTROL Ultimate Edition,PARANATURAL_POWERHOUSE_ACHIEVEMENT,Paranatural Powerhouse,Obtain the Launch Ability,72.0
+870780,CONTROL Ultimate Edition,THE_JOURNEY_OF_1000_MILES_ACHIEVEMENT,Strange Collection,Collect 40 Collectibles,64.4
+870780,CONTROL Ultimate Edition,HOTLINE_RING_ACHIEVEMENT,Unknown Caller ,,64.1
+870780,CONTROL Ultimate Edition,EMPOWERED_ACHIEVEMENT,Parautilitarian,Unlock 1 Ability Upgrade,62.2
+870780,CONTROL Ultimate Edition,WERE_GOING_SHOPPING_ACHIEVEMENT,Astral Construction,Construct a Weapon Form or Mod,60.5
+870780,CONTROL Ultimate Edition,BUREAU_ACQUAINTANCE_ACHIEVEMENT,Ritualistic Thinking,Cleanse 5 Control Points,58.5
+870780,CONTROL Ultimate Edition,SHIFTING_POSITIONS_ACHIEVEMENT,Shifting Positions,Obtain the Evade Ability,56.5
+870780,CONTROL Ultimate Edition,LOCK_DOWN_WITH_YOUR_SOCKS_ON_ACHIEVEMENT,Directorial Override,,52.1
+870780,CONTROL Ultimate Edition,INTERCEPT_TRAJECTORY_ACHIEVEMENT,Unstable Matter,Kill 50 enemies with the Launch Ability,51.9
+870780,CONTROL Ultimate Edition,BUREAU_BUDDY_ACHIEVEMENT,Ritual Intuition,Cleanse 10 Control Points,48.1
+870780,CONTROL Ultimate Edition,BEGINS_WITH_ACHIEVEMENT,Record Keeper,Collect 80 Collectibles,47.4
+870780,CONTROL Ultimate Edition,RETURN_TO_SENDER_ACHIEVEMENT,Proper Handling Procedures,Use Launch to throw a grenade or rocket,45.3
+870780,CONTROL Ultimate Edition,MARSHALL_MARSHALL_MARSHALL_ACHIEVEMENT,Old Boys' Club,,45.1
+870780,CONTROL Ultimate Edition,INSULAR_TELEKINESIS_ACHIEVEMENT,Insular Telekinesis,Obtain the Shield Ability,42.7
+870780,CONTROL Ultimate Edition,PERSONAL_WEALTH_ACHIEVEMENT,Paranatural Collection,"Collect more than 100,000 Source",41.5
+870780,CONTROL Ultimate Edition,ROCK_OUT_ACHIEVEMENT,Threshold,,41.4
+870780,CONTROL Ultimate Edition,ONE_STEP_ACHIEVEMENT,Bureau Archivist,Collect 120 Collectibles,39.4
+870780,CONTROL Ultimate Edition,PSYCHIC_OCCUPATION_ACHIEVEMENT,Psychic Occupation,Obtain the Seize Ability,39.2
+870780,CONTROL Ultimate Edition,RISING_THOUGHT_ACHIEVEMENT,Rising Thought,Obtain the Levitate Ability,38.4
+870780,CONTROL Ultimate Edition,TRINARY_ACHIEVEMENT,Career Development,Unlock all 3 Personal Mod slots,38.2
+870780,CONTROL Ultimate Edition,BROTHERS_KEEPER_ACHIEVEMENT,My Brother's Keeper,,38.2
+870780,CONTROL Ultimate Edition,HELPING_HAND_ACHIEVEMENT,The Importance of Synergy,Complete 5 Side Missions,36.3
+870780,CONTROL Ultimate Edition,PUPPET_MASTER_ACHIEVEMENT,Cognitive Intruder,Compel 10 enemies with the Seize Ability,36.0
+870780,CONTROL Ultimate Edition,ORDINARY_WORLD_ACHIEVEMENT,The Face of the Enemy,,33.7
+870780,CONTROL Ultimate Edition,BUREAU_HERO_ACHIEVEMENT,Discerning the Pattern,Cleanse 25 Control Points,33.4
+870780,CONTROL Ultimate Edition,FIRST_RESPONDER_ACHIEVEMENT,First On the Scene,Complete 1 Bureau Alert,33.3
+870780,CONTROL Ultimate Edition,THE_FISHER_KING_ACHIEVEMENT,Finnish Tango,,31.3
+870780,CONTROL Ultimate Edition,HERES_MUD_IN_YOUR_EYE_ACHIEVEMENT,Astral Phenomena,,31.1
+870780,CONTROL Ultimate Edition,THREEFOLD_ACHIEVEMENT,Non-Standard Issue,Upgrade any Weapon Form to Level 3,30.5
+870780,CONTROL Ultimate Edition,LARGE_HEDRON_COLLIDER_ACHIEVEMENT,Polaris,,30.4
+870780,CONTROL Ultimate Edition,WAKE_ACHIEVEMENT,Take Control,,30.0
+870780,CONTROL Ultimate Edition,HISSTERICAL_ACHIEVEMENT,Interdimensional Defender,Killed 1000 Hiss,29.1
+870780,CONTROL Ultimate Edition,UNRIVALED_ACHIEVEMENT,Expert Parautilitarian,Spend 50 Ability Points,29.1
+870780,CONTROL Ultimate Edition,STAFF_SUPPORT_ACHIEVEMENT,Inter-Departmental Cooperation,Complete 10 Side Missions,26.0
+870780,CONTROL Ultimate Edition,TIME_TO_DIE_ACHIEVEMENT,Living Archetypes,,24.8
+870780,CONTROL Ultimate Edition,TRIAL_LEWOUS_ACHIEVEMENT,War Games,Complete 5 Board Countermeasures,23.1
+870780,CONTROL Ultimate Edition,FRAMED_ACHIEVEMENT,Altered Manifestations May Occur,,22.6
+870780,CONTROL Ultimate Edition,PILLAR_OF_THE_COMMUNITY_ACHIEVEMENT,FBC Crisis Solution Task Force,Complete 15 Side Missions,21.1
+870780,CONTROL Ultimate Edition,TAKING_THE_HISS_ACHIEVEMENT,Familiar Methodologies,,21.1
+870780,CONTROL Ultimate Edition,THE_MOLD_ONE_ACHIEVEMENT,Aggressive Growth,,20.9
+870780,CONTROL Ultimate Edition,MULTI_LAUNCH_ACHIEVEMENT,Multiple Applications,Use Multi-Launch to hit 3 targets,19.6
+870780,CONTROL Ultimate Edition,CREATE_DESTROY_ACHIEVEMENT,< Make/Unmake >,Use Shape and Fracture a combined total of 100 times,18.2
+870780,CONTROL Ultimate Edition,HARTFELT_ACHIEVEMENT,The Third Thing,,17.2
+870780,CONTROL Ultimate Edition,PHANTOM_POOP_ACHIEVEMENT,Astral Plumbing,,16.4
+870780,CONTROL Ultimate Edition,DLC2_LORE_ACHIEVEMENT,In-depth Investigations,Find 80% of the Collectibles in the Investigations Sector,15.7
+870780,CONTROL Ultimate Edition,X_RAYS_ACHIEVEMENT,Hostile Work Environment,Kill 50 Hiss Sharpened,15.7
+870780,CONTROL Ultimate Edition,UNLIMITED_ACHIEVEMENT,Master Parautilitarian,Spend 100 Ability Points,15.5
+870780,CONTROL Ultimate Edition,SILENCE_IS_GOLDEN_ACHIEVEMENT,Head of Communications,,15.4
+870780,CONTROL Ultimate Edition,RETRO_GAMER_ACHIEVEMENT,Workplace Recreation,Play a single game in Arcade Mode,13.5
+870780,CONTROL Ultimate Edition,TICKET_TO_RIDE_ACHIEVEMENT,Star Performance,,13.3
+870780,CONTROL Ultimate Edition,PROBLEM_SOLVER_ACHIEVEMENT,Crisis Management,Complete 5 Bureau Alerts,12.6
+870780,CONTROL Ultimate Edition,CUSTOM_BUILT_ACHIEVEMENT,Surge of Power,,10.7
+870780,CONTROL Ultimate Edition,MASTER_OF_TARTARUS_ACHIEVEMENT,A Strong Foundation,Complete all Missions in the Foundation,8.3
+870780,CONTROL Ultimate Edition,SHIELD_BASH_ACHIEVEMENT,Volatile Debris,Kill 10 enemies with the Shield Burst Ability,8.3
+870780,CONTROL Ultimate Edition,AIR_SUPERIORITY_ACHIEVEMENT,Elevated Mind,Kill 25 Airborne Rangers,7.2
+870780,CONTROL Ultimate Edition,EXPLOSIONS_WITH_FRIENDS_ACHIEVEMENT,Surge Protector,Kill 50 enemies with Surge,6.9
+870780,CONTROL Ultimate Edition,FIRST_CLASS_DIRECTOR_ACHIEVEMENT,Astral Tactician,Complete 25 Board Countermeasures,6.3
+870780,CONTROL Ultimate Edition,URBAN_SPELUNKER_AGAIN_ACHIEVEMENT,Chief Investigator,Find 80% of the hidden locations in the Investigations Sector,5.3
+870780,CONTROL Ultimate Edition,SPECIAL_DELIVERY_ACHIEVEMENT,"Work Smarter, Not Harder",,5.2
+870780,CONTROL Ultimate Edition,FEELING_LUCKY_ACHIEVEMENT,One of Us,,4.6
+870780,CONTROL Ultimate Edition,RECRUITMENT_OFFICER_ACHIEVEMENT,Supportive Staff,Have a Deployed Ranger kill 5 enemies,4.2
+870780,CONTROL Ultimate Edition,URBAN_SPELUNKER_ACHIEVEMENT,Niche Position,Find all hidden locations in the Foundation,4.2
+870780,CONTROL Ultimate Edition,DIGGING_FOR_CLUES_ACHIEVEMENT,Subterranean Research,Collect all Collectibles in the Foundation,4.1
+870780,CONTROL Ultimate Edition,BATTERING_RAM_ACHIEVEMENT,Rush Job,Kill 100 enemies with Shield Rush,3.9
+870780,CONTROL Ultimate Edition,VIVA_PINATA_ACHIEVEMENT,Vending Spree,,3.5
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0001,Gathering Storm,,92.7
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0002,Point of No Return,,83.5
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0022,Open for Business,Successfully Stagger enemies 50 times.,71.1
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0004,Stoking the Flame,,68.0
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0003,Company of Wolves,,66.2
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0037,Lost and Found,,64.7
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0005,Family Reunion,,60.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0027,Quick Study,"Learn the Stone, Water, Wind, and Moon combat stances.",57.2
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0032,Slay,Acquire 30 pieces of Vanity Gear.,54.5
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0045,Hero of the People,Liberate 12 occupied areas in Izuhara.,53.4
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0019,Flash of Steel,Defeat 20 enemies with a counterattack after a Perfect Parry.,52.8
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0031,Gifted,Collect 10 gifts.,49.1
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0034,Den of Thieves,,48.4
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0007,Birthright,,48.1
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0020,Witness Protection,,46.5
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0006,Leader of the People,,46.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0008,Dying Embers,,42.7
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0009,The Ghost,,42.0
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0010,The Exiled Alliance,,40.4
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0025,Haunting Precision,Kill 20 enemies with Ghost Stance strikes.,40.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0030,A Charming Man,Equip a charm in all 6 slots.,39.8
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0047,Good Riddance,Liberate 8 occupied areas in Toyotama.,39.1
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0028,Every Trick in the Book,Acquire all the throwable Ghost Weapon techniques.,38.7
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0011,Sovereign End,,37.4
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0012,Mono No Aware,,36.8
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0058,Grand Opening,Purchase something from Baku the Voiceless in New Game+.,35.0
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0029,The Perfect Storm,Fully upgrade your sword.,34.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0046,A Fight For The Isle….,Liberate all occupied areas in Izuhara.,34.1
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0016,The Headstrong Thief,,33.1
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0041,A Moment in Time,Personalize a scene in Photo Mode.,33.0
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0024,Have a Nice Fall,,29.5
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0060,Out of the Past,,28.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0049,Mass Eviction,Liberate 7 occupied areas in Kamiagata.,28.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0043,Know Your Enemy,Collect 20 Mongol artifacts.,27.9
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0015,The Unbending Archer,,27.9
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0014,The Vengeful Warrior,,27.4
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0048,Securing Sanctuary….,Liberate all occupied areas in Toyotama.,26.9
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0021,All in the Wrist,Defeat the maximum amount of enemies within a single Standoff.,26.6
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0017,Teller of Tales,Complete all of the Mythic Tales.,26.2
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0026,The Ghost of Legend,Build your Legend to earn the title Ghost of Tsushima.,26.0
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0062,The Benefit of All Beings,Build your Legend on Iki Island to earn the title Legacy Redeemer.,25.9
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0064,Treasures of the Past,,24.6
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0013,The Warrior Monk,,24.6
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0070,A Few Splinters,Complete all bokken duels at the Hidden Cove Tournament.,23.9
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0050,A New Safe Haven,Liberate all occupied areas in Kamiagata.,22.2
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0051,Master Liberator,Liberate the entirety of Tsushima Island.,22.0
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0038,Monochrome Masters,,22.0
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0063,The Butcher Redeemed,Liberate Iki Island by defeating the Eagle and driving the invaders from Mongol territory.,21.4
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0023,There Can Be Only One,Successfully complete every duel.,19.9
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0069,Chiyoko's Song,,15.6
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0071,Well-Rounded Warrior,"Complete all Haiku, Onsen, Shinto Shrines, and Bamboo Strikes on Iki Island.",15.1
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0035,Favor of the Kami,Find and honor all of the Shinto Shrines on Tsushima.,14.5
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0042,Avid Reader,Collect 20 Records.,14.0
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0033,Light the Way,Rekindle all the lighthouses of Tsushima.,13.6
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0065,Elegy for Kazumasa,,13.2
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0072,Blood on Your Hands,,12.2
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0055,Promising Start,Complete a Legends Mode story.,11.6
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0018,Helping Sword Hand,Complete all Tales of Tsushima.,11.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0044,"Body, Mind, and Spirit","Complete all Hot Springs, Haiku, Inari Shrines, and Bamboo Strikes.",10.7
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0068,Pride of Ishikawa,,9.4
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0036,Honor the Unseen,,8.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0061,Friend to All Raiders,Complete all Tales of Iki.,7.5
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0040,Dirge of the Fallen Forge,,6.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0066,Common Courtesy,Discover and complete all unwritten tales on Iki Island.,6.2
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0056,True Understanding,Complete all Legends Mode stories on a single difficulty.,5.4
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0067,Monkey See,,5.2
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0039,Cooper Clan Cosplayer,,5.2
+2215430,Ghost of Tsushima DIRECTOR'S CUT,livinglegend,Living Legend,Obtain all base game achievements.,4.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0057,Self-Actualized,Reach rank 20 in any role.,4.1
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0074,Champion of the Kami,Win a Legends Rivals match.,4.0
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0054,Ultimate Truth,Complete the final wave in a gold Survival.,3.8
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0073,Honor Bound,Bind a piece of gear to a class.,3.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0059,A Legend for All Time,Complete Jin's Journey in New Game+.,3.3
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0075,Cursed No More,Purify a Cursed piece of gear.,3.0
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0053,Ultimate Warrior,Reach rank 20 with all roles.,2.2
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0052,Transcendence,Complete all 3 Raid chapters.,2.2
+2215430,Ghost of Tsushima DIRECTOR'S CUT,_autoGenTrophy_0076,A Painful Blockage,Summon five Shades in a single Rivals match.,2.0
+1259420,Days Gone,DG1_ACH_28,Finders Keepers,Unlock your first collectible,95.8
+1259420,Days Gone,DG1_ACH_0,Just a Flesh Wound,,88.5
+1259420,Days Gone,DG1_ACH_32,Better Living through Chemistry,"Upgrade either your Health, Stamina, or Focus for the first time",81.1
+1259420,Days Gone,DG1_ACH_39,Don't Stop Me Now,Unlock your first skill,76.2
+1259420,Days Gone,DG1_ACH_2,The Ends and the Means,,71.0
+1259420,Days Gone,DG1_ACH_38,Kitchen Courier,Sell Animal Meat or Plants to any Encampment,67.8
+1259420,Days Gone,DG1_ACH_1,Special Delivery,,65.7
+1259420,Days Gone,DG1_ACH_23,First Time Buyer,Upgrade your bike for the first time,64.9
+1259420,Days Gone,DG1_ACH_44,D.I.Y. Oregonian,Craft 50 items,52.0
+1259420,Days Gone,DG1_ACH_22,Farewell Original,"Purchase an upgrade under the Performance, Visual, and Paint Categories for your bike",49.7
+1259420,Days Gone,DG1_ACH_3,Lost and Found,,49.6
+1259420,Days Gone,DG1_ACH_16,One Down,Defeat your first Horde,46.2
+1259420,Days Gone,DG1_ACH_40,I'm Out of Control,Unlock 15 skills,44.9
+1259420,Days Gone,DG1_ACH_4,Brothers in Arm,,44.3
+1259420,Days Gone,DG1_ACH_36,Make it Rain,"Spend 20,000 credits at one Encampment",40.2
+1259420,Days Gone,DG1_ACH_31,Surviving isn't Living,Rescue 10 survivors,39.6
+1259420,Days Gone,DG1_ACH_5,Take Back Your Name,,39.3
+1259420,Days Gone,DG1_ACH_6,Riding NOMAD,,38.5
+1259420,Days Gone,DG1_ACH_7,Hold on Tight,,38.3
+1259420,Days Gone,DG1_ACH_27,Lend Me Your Ears,Collect 989 Freaker Ears,37.7
+1259420,Days Gone,DG1_ACH_41,There's No Stopping Me,Unlock 30 skills,37.0
+1259420,Days Gone,DG1_ACH_34,Best Friends Forever,Receive the Allied Trust status with an Encampment,36.9
+1259420,Days Gone,DG1_ACH_37,"Welcome to the Party, Pal","Clear all Ambush Camps, Infestations, and NERO Checkpoints in a single region",35.9
+1259420,Days Gone,DG1_ACH_8,It's Getting Cold Outside,,35.7
+1259420,Days Gone,DG1_ACH_9,Morior Invictus,,33.8
+1259420,Days Gone,DG1_ACH_10,I've Been Waiting for This,,32.5
+1259420,Days Gone,DG1_ACH_11,Days Done,Complete the story of Days Gone,31.5
+1259420,Days Gone,DG1_ACH_33,Performance Enhanced,"Max out either your Health, Stamina, or Focus",24.7
+1259420,Days Gone,DG1_ACH_35,Best Friends Forever (For Life),Gain the Allied Trust status with three different Encampments,23.9
+1259420,Days Gone,DG1_ACH_29,Wannabe Fortune Hunter,Unlock over 50% of the collectibles,23.1
+1259420,Days Gone,DG1_ACH_25,The Art of Bike Repair,Apply 100 scrap to your bike,23.0
+1259420,Days Gone,DG1_ACH_18,This is a Knife,,21.5
+1259420,Days Gone,DG1_ACH_20,Old Reliable,Kill 200 Enemies with a Crafted Weapon,20.0
+1259420,Days Gone,DG1_ACH_14,Marauder Camp Hunter,Complete the Marauder Camp Hunter storyline,19.6
+1259420,Days Gone,DG1_ACH_13,Infestation Exterminator,Complete the Infestation Exterminator storyline,19.5
+1259420,Days Gone,DG1_ACH_26,You've Got Red on You,Collect 541 Items from corpses,18.8
+1259420,Days Gone,DG1_ACH_19,Ghost of Farewell,Get 100 stealth kills,18.5
+1259420,Days Gone,DG1_ACH_15,World's End,Complete the World's End storyline,18.4
+1259420,Days Gone,DG1_ACH_42,Mr. Fahrenheit,Unlock 45 skills,17.8
+1259420,Days Gone,DG1_ACH_43,Go Kick Rocks,Knock down 12 Anarchist Cairns,13.4
+1259420,Days Gone,DG1_ACH_12,Ambush Camp Hunter,Complete the Ambush Camp Hunter storyline,11.8
+1259420,Days Gone,DG1_ACH_17,Farewell Drift,Accumulate 10 minutes of drifting while on your bike,10.6
+1259420,Days Gone,DG1_ACH_47,Participation Award,Earn your first Bronze Medal in a Challenge,9.9
+1259420,Days Gone,DG1_ACH_48,Second (the) Best,Earn your first Silver Medal in a Challenge,7.4
+1259420,Days Gone,DG1_ACH_30,The Broken Roadshow,Unlock over 75% of collectibles,7.2
+1259420,Days Gone,DG1_ACH_21,Variety is the Spice of Life,Kill an enemy with every type of crossbow bolt,5.8
+1259420,Days Gone,DG1_ACH_49,Golden Boy,Earn your first Gold Medal in a Challenge,4.8
+1259420,Days Gone,DG1_ACH_46,Days Gone in 60 Seconds,Defeat a Horde in under 1 minute in Survival Mode,4.1
+1259420,Days Gone,DG1_ACH_24,Burnout Apocalypse,Use nitro and drift at the same time on your bike for at least 5 seconds,4.0
+1259420,Days Gone,DG1_ACH_51,Worthy,Fully upgrade any Ring,3.4
+1259420,Days Gone,DG1_ACH_50,I Make This Look Good,Earn a Gold Medal in a Challenge with a Character Skin and Custom Accent equipped,3.2
+1259420,Days Gone,DG1_ACH_45,Surviving is Living,Complete the story of Days Gone in Survival Mode,3.2
+1259420,Days Gone,DG1_ACH_57,One More Ride,Complete the story of Days Gone in New Game+,3.2
+1259420,Days Gone,DG1_ACH_55,Lost & Damned,Reach the Founder Rank,3.2
+1259420,Days Gone,DG1_ACH_56,Gotta Patch 'Em All,Unlock all Patches,2.8
+1259420,Days Gone,DG1_ACH_59,Logan's Shadow,Kill an enemy with every type of ammo from a mysterious weapon earned in New Game+,2.6
+1259420,Days Gone,DG1_ACH_58,2 Days 2 Done,Complete the story of Days Gone on Hard II or Survival II in New Game+,2.5
+1259420,Days Gone,DG1_ACH_54,"Dolla Dolla Bills, Y'all",Spend 3000 credits on your Loadout,2.5
+1259420,Days Gone,DG1_ACH_52,Gold Team Rules,Earn a Gold Medal in all Challenges,2.3
+1259420,Days Gone,DG1_ACH_53,"You Done Good, Kid",Earn a Medal in all Sub-Challenges,2.1
+1259420,Days Gone,DG1_ACH_60,One Percenter,"Go above and BEYOND, unlocking every trophy in Days Gone",1.7
+1259420,Days Gone,DG1_ACH_63,Freakshow,,1.4
+1259420,Days Gone,DG1_ACH_61,"More Freakers, More Problems",,1.4
+1259420,Days Gone,DG1_ACH_66,Sarah's Gift,,0.8
+1259420,Days Gone,DG1_ACH_62,I'm On Top of the World,,0.8
+1259420,Days Gone,DG1_ACH_64,Survivor,,0.7
+1259420,Days Gone,DG1_ACH_65,Dead Don’t Ride,,0.6
+752590,A Plague Tale: Innocence,ACH_01,The de Rune Legacy,,82.1
+752590,A Plague Tale: Innocence,ACH_02,The Strangers,,75.3
+752590,A Plague Tale: Innocence,ACH_03,Retribution,,72.1
+752590,A Plague Tale: Innocence,ACH_04,The Apprentice,,66.0
+752590,A Plague Tale: Innocence,ACH_05,The Ravens' Spoils,,61.6
+752590,A Plague Tale: Innocence,ACH_06,Damaged Goods,,59.7
+752590,A Plague Tale: Innocence,ACH_07,The Path Before Us,,57.1
+752590,A Plague Tale: Innocence,ACH_08,Our Home,,55.8
+752590,A Plague Tale: Innocence,ACH_09,In the Shadow of Ramparts,,53.2
+752590,A Plague Tale: Innocence,ACH_10,The Way of Roses,,52.1
+752590,A Plague Tale: Innocence,ACH_11,Alive,,51.8
+752590,A Plague Tale: Innocence,ACH_25,Alchemist,Craft 100 ammunitions,51.4
+752590,A Plague Tale: Innocence,ACH_12,All That Remains,,50.6
+752590,A Plague Tale: Innocence,ACH_13,Penance,,50.3
+752590,A Plague Tale: Innocence,ACH_14,Blood Ties,,49.3
+752590,A Plague Tale: Innocence,ACH_15,Remembrance,,47.6
+752590,A Plague Tale: Innocence,ACH_16,Coronation,,44.1
+752590,A Plague Tale: Innocence,ACH_17,Knights!,Complete all chapters,41.4
+752590,A Plague Tale: Innocence,ACH_35,The Blacksmith,Find Rodric's forge,27.8
+752590,A Plague Tale: Innocence,ACH_18,Herbalist,Find 6 flowers,27.6
+752590,A Plague Tale: Innocence,ACH_31,Tribute,Find the tomb,26.0
+752590,A Plague Tale: Innocence,ACH_27,More practice,Complete the aiming training,22.2
+752590,A Plague Tale: Innocence,ACH_33,Merciful,Save the dying,22.0
+752590,A Plague Tale: Innocence,ACH_30,Savior,Save a soldier,19.1
+752590,A Plague Tale: Innocence,ACH_28,Feeding the hungry,Find a lunch for Hugo,17.7
+752590,A Plague Tale: Innocence,ACH_23,Not a toy anymore,Fully upgrade the sling,16.1
+752590,A Plague Tale: Innocence,ACH_20,Curiosities hunter,Find 13 curiosities,15.6
+752590,A Plague Tale: Innocence,ACH_24,Handfull of pockets,Fully upgrade the equipment,12.3
+752590,A Plague Tale: Innocence,ACH_32,The hard way,Enter through the main door,10.8
+752590,A Plague Tale: Innocence,ACH_29,Found!,Play hide-and-seek,9.3
+752590,A Plague Tale: Innocence,ACH_26,Resource sharing,Enter into the 5 alchemist carts,7.7
+752590,A Plague Tale: Innocence,ACH_22,Big sister,Find all the gifts for the orphans,6.1
+752590,A Plague Tale: Innocence,ACH_34,Captain Sidekick,Stay with the captain,6.0
+752590,A Plague Tale: Innocence,ACH_19,Botanist,Find all the flowers,5.9
+752590,A Plague Tale: Innocence,ACH_21,Curiosities collector,Find all curiosities,5.7
+1182900,A Plague Tale: Requiem,ACH_01,Under a New Sun,,83.6
+1182900,A Plague Tale: Requiem,ACH_02,Newcomers,,71.2
+1182900,A Plague Tale: Requiem,ACH_03,A Burden of Blood,,66.0
+1182900,A Plague Tale: Requiem,ACH_04,Protector's Duty,,62.6
+1182900,A Plague Tale: Requiem,ACH_05,In our Wake,,60.7
+1182900,A Plague Tale: Requiem,ACH_28,Alchemist,,59.8
+1182900,A Plague Tale: Requiem,ACH_06,Leaving all Behind,,58.2
+1182900,A Plague Tale: Requiem,ACH_07,Felons,,56.2
+1182900,A Plague Tale: Requiem,ACH_08,A Sea of Promises,,55.0
+1182900,A Plague Tale: Requiem,ACH_09,Tales and Revelations,,53.4
+1182900,A Plague Tale: Requiem,ACH_10,Bloodline,,51.1
+1182900,A Plague Tale: Requiem,ACH_11,The Cradle of Centuries,,50.3
+1182900,A Plague Tale: Requiem,ACH_12,The Life We Deserve,,49.6
+1182900,A Plague Tale: Requiem,ACH_13,Nothing Left,,49.1
+1182900,A Plague Tale: Requiem,ACH_14,Healing our Wounds,,49.0
+1182900,A Plague Tale: Requiem,ACH_15,Dying Sun,,48.7
+1182900,A Plague Tale: Requiem,ACH_16,King Hugo,,48.4
+1182900,A Plague Tale: Requiem,ACH_17,Knights!,,48.1
+1182900,A Plague Tale: Requiem,ACH_27,Night guard,,41.8
+1182900,A Plague Tale: Requiem,ACH_23,Improved crossbow,Fully upgrade the crossbow,34.0
+1182900,A Plague Tale: Requiem,ACH_32,Perfect shot,,27.2
+1182900,A Plague Tale: Requiem,ACH_35,Mercy,,27.0
+1182900,A Plague Tale: Requiem,ACH_25,Effective instruments,Fully upgrade the instruments,24.8
+1182900,A Plague Tale: Requiem,ACH_33,Perfect throw,,23.8
+1182900,A Plague Tale: Requiem,ACH_24,Handful of pockets,Fully upgrade the gear,19.7
+1182900,A Plague Tale: Requiem,ACH_22,Not a toy anymore,Fully upgrade the sling,19.1
+1182900,A Plague Tale: Requiem,ACH_26,Pocket laboratory,Fully upgrade the alchemy,18.8
+1182900,A Plague Tale: Requiem,ACH_30,Fighter,Fully improve the Aggressive skills,16.6
+1182900,A Plague Tale: Requiem,ACH_18,Herbalist,Find all flowers,12.6
+1182900,A Plague Tale: Requiem,ACH_29,Sneaky,Fully improve the Prudence skills,9.8
+1182900,A Plague Tale: Requiem,ACH_34,Old protector,,9.3
+1182900,A Plague Tale: Requiem,ACH_19,Ornithologist,Find all feathers,9.2
+1182900,A Plague Tale: Requiem,ACH_21,Immortal memories,Recall all souvenirs,7.5
+1182900,A Plague Tale: Requiem,ACH_20,Explorer,Open all the secret chests,6.1
+1182900,A Plague Tale: Requiem,ACH_31,Malignant,Fully improve the Opportunism skills,5.8
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_9,A Grizzly Encounter,,92.6
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_10,Blood Debt,,91.1
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_8,Knock off the Rust,Purchase a Skill,86.3
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_5,Spit Shine,Upgrade one piece of armor,82.7
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_13,The Cauldron,,69.4
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_11,Backyard Brawl,,69.2
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_12,Root of the Problem,,67.5
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_4,How it Started,Equip an Enchantment,67.5
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_6,Spartan Ways,Remember the Spartan teachings,60.2
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_14,Off the Leash,,59.7
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_15,Comeuppance,,58.1
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_25,Making Amends,,57.3
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_16,Better Together,,55.8
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_1,Ragnarök,,55.1
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_23,New Friends,,52.7
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_26,It Was a Good Day,,51.5
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_24,Full Gufa,,47.1
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_28,Besties,,46.6
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_22,Rebel Leader,,45.3
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_21,Funeral for a Friend,,35.4
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_5,Invitation Accepted,Discover the secret of Valhalla,34.1
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_20,How it's Going,Fully repair the Amulet of Yggdrasil,33.3
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_30,Pure of Hart,,30.7
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_27,Invasive Species ,,29.2
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_29,Rightful Place,,29.0
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_14,Style Points,Equip a Cosmetic Armor,28.0
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_0,Ready for Commitment,Fully upgrade one armor set,26.3
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_17,Phalanx,Obtain all Shields,26.3
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_7,Full Belly,Obtain all of the Apples of Iðunn and Horns of Blood Mead,26.3
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_6,Dark Odyssey,,25.9
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_19,Dragon Slayer,Craft the Dragon Scaled Armor Set,25.7
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_7,"Blood, Sweat, and Týr",,23.1
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_2,Grave Mistake,,21.9
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_8,Scry Me a River,,21.8
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_31,Trials by Fire,,21.8
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_3,The True Queen,,20.9
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_10,"No Kratos, No Scry",,19.0
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_1,The Florist,,17.8
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_4,God of Hope,,17.7
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_2,The Librarian,Collect all of the Books,17.1
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_9,Wayfarer,Visit all 9 Realms in Valhalla,16.2
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_3,The Curator,Collect all of the Artifacts,15.5
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_12,"Easy Come, Easy Go","Acquire more than 15,000 Fleeting Echoes on a single attempt",14.2
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_15,You Again?,,13.6
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_18,Collector,Obtain all Relics and Sword Hilts,13.2
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_13,Understood the Assignment,Complete 9 Mastery Quests,12.4
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_1_0,The Bear and the Wolf,Collect all Trophies,10.8
+2322010,God of War Ragnarök,NEW_ACHIEVEMENT_2_11,Fight at the Forum,Participate in a fight at The Forum arena,10.6
